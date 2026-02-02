@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="container">
+      <div class="books">
+      </div>
+      <dialog>
+        <form class="dialogForm" method="get" action="/">
+        <p>
+          <label for="Name">
+            Name:
+          </label>
+          <input name="name" id="Name" type="text" required>
+        </p>
+        <p>
+          <label for="Author">
+            Author:
+          </label>
+          <input name="author" id="Author" type="text" required>
+        </p>
+        <p>
+          <label for="Year">
+            Year:
+          </label>
+          <input name="year" id="Year" type="tel" required>
+        </p>
+        <p>
+          <label for="Pages">
+            Pages:
+          </label>
+          <input name="pages" id="Pages" type="tel" required>
+        </p>
+        <p>
+          <label for="Read">
+            Read?
+          </label>
+          <input name="readBox" id="Read" type="checkbox">
+        </p>
+        <button class="buttonSumbit" type="submit">Submit</button>
+        <button class="close-button">x</button>
+      </form>
+    </dialog>
+  </div>
+</body>
+<script src="script.js"></script>
+</html>

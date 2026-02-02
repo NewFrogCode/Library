@@ -1,0 +1,108 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  /* background-color: #ede8do; */
+  position: relative;
+}
+
+.books {
+  display: flex;
+  gap: 20px;
+}
+
+.book {
+  width: 200px;
+  height: 300px;
+  background-color: #d93a1a;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  justify-content: space-around;
+  box-shadow: 0px 0px 14px -3px;
+  position: relative;
+}
+
+.book .pages {
+  font-size: 12px;
+}
+
+.add {
+  width: 200px;
+  height: 300px;
+  background-color: transparent;
+  border: 1px solid red;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+}
+
+.add button {
+  font-size: 100px;
+  text-decoration: none;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+dialog {
+  position: absolute;
+  top: 0;
+  border: 1px solid black;
+  box-shadow: 0px 0px 7px -3px;
+}
+
+form p {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+}
+
+input {
+  width: 100%;
+}
+
+label {
+  width: 70px;
+}
+
+.close-button {
+  background: none;
+  border: none;
+  position: absolute;
+  top: 0;
+  right: 0;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.button-remove {
+  background-color: beige;
+  border: none;
+  cursor: pointer;
+  margin-top: -26px;
+  box-shadow: 0px 0px 7px -3px;
+}
+
+.button-read {
+  background: none;
+  border: none;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  background: gray;
+  border-radius: 8px 0 0 0;
+  cursor: pointer;
+}
+
+.button-positive {
+  background-color: #07db2a;
+}
+
+.button-negative {
+  background-color: #fc0303;
+}
